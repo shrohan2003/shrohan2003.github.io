@@ -28,3 +28,15 @@ dialog{width:min(90vw,720px);box-sizing:border-box;background:#101512;color:var(
   .gallery-controls button, #more-photos, dialog form button { min-height: 44px; min-width: 44px; }
   .contact-links { gap: 4px 20px; }
 }
+
+main > #activities, main > #education { padding-block: 28px; }
+#activities h2, #education h2 { margin-bottom: 14px; }
+#activities p, #education p { margin-block: 0; }
+@media (max-width: 720px) {
+  main > section:not(.hero) { padding-block: 32px; }
+  main > #activities, main > #education { padding-block: 22px; }
+  .projects { margin-top: 16px; }
+  .projects article { padding-block: 16px; }
+  .projects p { margin-block: 8px; }
+  .projects a { display: inline-flex; align-items: center; min-height: 44px; }
+}
