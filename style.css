@@ -40,3 +40,18 @@ main > #activities, main > #education { padding-block: 28px; }
   .projects p { margin-block: 8px; }
   .projects a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Services, AI and project pages */
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.action.ghost{background:transparent;color:var(--ink);border:1px solid var(--edge)}
+.action.ghost:hover{background:var(--mint);color:var(--ink)}
+.section-intro{max-width:65ch;margin:0;color:#c4cfc7;font-size:19px}
+.section-intro a{color:var(--accent)}
+.section-intro+.projects{margin-top:20px}
+.case h1{font-size:clamp(44px,6vw,80px);margin-bottom:22px}
+.case ul{max-width:65ch;padding-left:1.2em;color:#c4cfc7}.case li{margin:.5em 0}
+.case>section>p:not(.label){max-width:65ch}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.shots figure{transform:none;box-shadow:none}
+.shots figcaption{display:block;letter-spacing:.02em;text-transform:none;padding:4px 4px 2px}
+@media(max-width:720px){.shots{grid-template-columns:1fr}.section-intro{font-size:17px}}
