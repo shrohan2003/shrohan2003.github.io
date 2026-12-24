@@ -1,5 +1,5 @@
 const photos = [
-  ['shanjidul-hasan-rohan.png', 'Shanjidul Hasan Rohan — professional portrait'],
+  ['shanjidul-hasan-rohan.png', 'Shanjidul Hasan Rohan, professional portrait'],
   ['portrait.jpg', 'GitHub portrait'],
   ['facebook-profile.jpg', 'Facebook profile photo'],
   ['instagram-profile.jpg', 'Instagram profile photo']
