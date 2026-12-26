@@ -11,10 +11,10 @@
 // Night is the default. A saved day choice is applied before the first paint.
 try { if (localStorage.getItem('portfolio-mode') === 'day') { document.documentElement.dataset.mode = 'day'; document.querySelector('meta[name="theme-color"]').content = '#ffffff' } } catch {}
 </script>
-<link rel="icon" href="portrait.jpg">
-<link rel="preload" href="fonts/hepta-slab.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="icon" href="https://shrohan2003.github.io/portrait.jpg">
+<link rel="preload" href="https://shrohan2003.github.io/fonts/hepta-slab.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://shrohan2003.github.io/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://shrohan2003.github.io/style.css?v=7">
 <title>Shanjidul Hasan Rohan | Software Engineer at Staksa &amp; MediaStarboard</title>
 <meta name="description" content="Shanjidul Hasan Rohan is a software engineer in Dhaka, Bangladesh, at Staksa Limited and MediaStarboard. High-level design, CI/CD, AWS, and ten live apps you can try.">
 <link rel="canonical" href="https://shanjidul-rohan.netlify.app/">
@@ -34,26 +34,54 @@ try { if (localStorage.getItem('portfolio-mode') === 'day') { document.documentE
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<header class="site"><p class="head"><a class="brand" href="#top">Shanjidul Hasan Rohan</a><span class="place" hidden>Dhaka, <time id="clock"></time></span></p>
+<aside class="blood" aria-label="Blood group"><svg viewBox="0 0 24 30" width="24" height="30" aria-hidden="true"><path d="M12 2.5C8 9 3.5 13.6 3.5 19a8.5 8.5 0 0 0 17 0C20.5 13.6 16 9 12 2.5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><b><span class="sr">My blood group is </span>A+</b><span>Last blood donation<strong>23 November 2026</strong></span></aside>
+<header class="site top"><div class="head"><a class="brand" href="#top">Shanjidul Hasan <b>Rohan</b></a></div>
 <nav aria-label="Sections"><a href="#work">Work</a><a href="#apps">Apps</a><a href="#life">Life</a><a href="#contact">Contact</a></nav><button class="mode" id="mode" type="button" aria-label="Switch to day mode"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 1.8v3.1m0 14.2v3.1M1.8 12h3.1m14.2 0h3.1M4.8 4.8 7 7m10 10 2.2 2.2m0-14.4L17 7M7 17l-2.2 2.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></g><path class="moon" d="M20.6 14.6A9.2 9.2 0 0 1 9.4 3.4a9.2 9.2 0 1 0 11.2 11.2z" fill="currentColor"/></svg><span id="mode-word" aria-hidden="true">Day</span></button></header>
 
 <main id="top">
 <section class="hero wrap">
-<h1>Shanjidul <span>Hasan Rohan</span></h1>
-<p class="lead">Software engineer<span class="in"> in Dhaka</span>. I design systems, build apps and put them online.</p>
-<figure class="portrait"><button type="button" data-photo="4" aria-label="Open the portrait"><img src="img/rohan-800.webp" srcset="img/rohan-460.webp 460w, img/rohan-800.webp 800w" sizes="(max-width: 760px) 40vw, 400px" alt="Shanjidul Hasan Rohan in a dark suit" width="800" height="800" fetchpriority="high"></button></figure>
+<h1><span>Shanjidul</span> <span>Hasan</span> <span class="neon">Rohan</span></h1>
+<p class="role">Software engineer</p>
+<div class="intro"><p class="lead">Bring me an idea and I will put it online.</p>
+<p>I draw the system first, build the front end and the back end, test it hard and run it on AWS. Right now I work on two products at once: one sells tickets automatically, the other shows a marketing team what its ads bring back. In my own time I built ten apps. Open any of them and try to break it.</p></div>
+<figure class="portrait"><button type="button" data-photo="4" aria-label="Open the portrait"><img src="https://shrohan2003.github.io/img/rohan-800.webp" srcset="https://shrohan2003.github.io/img/rohan-460.webp 460w, https://shrohan2003.github.io/img/rohan-800.webp 800w" sizes="(max-width: 760px) 40vw, 400px" alt="Shanjidul Hasan Rohan in a dark suit" width="800" height="800" fetchpriority="high"></button></figure>
 <p class="more"><button type="button" data-photo="0">More photos</button></p>
 </section>
 
 <section class="wrap jobs" id="work"><h2 class="sr">Work experience</h2>
-<article class="job"><h3>Staksa Limited</h3><p class="when"><b>Software Engineer</b> October 2026 to now · Remote</p><p>I design the systems and build the data tools the team works with every day.</p><details><summary>What I do there<span class="sr"> at Staksa Limited</span></summary><ul><li>Wrote the high-level design (HLD) of the event data platform: mapped how it works today from the real code, then proposed a new structure with diagrams.</li><li>Built a Python and PostgreSQL pipeline that runs every week on AWS. Its first full run stored 288,599 public event listings from 13 sites in under 7 minutes.</li><li>Made a page where the team can search and filter those events, and a browser tool that helps them read seating maps.</li></ul></details></article>
-<article class="job"><h3>MediaStarboard</h3><p class="when"><b>Software Engineer</b> October 2026 to now · Remote</p><p>I work on CI/CD, AWS and the product itself, from access rules to reports.</p><details><summary>What I do there<span class="sr"> at MediaStarboard</span></summary><ul><li>Automated checks and beta deployments for front end and back end with GitHub Actions, Terraform and AWS.</li><li>Access rules for each organization, ad approvals, a server-side audit log and correct report numbers. 71 pull requests merged.</li><li>Tested the whole app as every kind of user and sent the team clear bug reports.</li></ul></details></article>
+<article class="job"><h3>Staksa Limited</h3><p class="when"><b>Software Engineer</b> October 2026 to now · Remote</p><p>Staksa is a fully automated ticket selling system. I design how its parts work together, and I build the data tools behind it.</p><details><summary>What I do there<span class="sr"> at Staksa Limited</span></summary><ul><li>Wrote the high-level design (HLD): how the system works today, taken from the real code, and a better structure for the future, with diagrams.</li><li>Built a Python and PostgreSQL pipeline that runs every week on AWS. Its first full run stored 288,599 events in under 7 minutes.</li><li>Made a page where the team can search and filter those events, and a browser tool that helps them read seating maps.</li></ul></details></article>
+<article class="job"><h3>MediaStarboard</h3><p class="when"><b>Software Engineer</b> October 2026 to now · Remote</p><p>MediaStarboard is a system for a company’s marketing department. The team plans campaigns and ads in it, approves them, and sees what each ad brings back in numbers like ROAS, the money earned for every dollar spent on ads.</p><details><summary>What I do there<span class="sr"> at MediaStarboard</span></summary><ul><li>Made the report numbers correct: ROAS, cost per click and the totals under them.</li><li>Built access rules for each organization, ad approvals and an audit log. 71 pull requests merged.</li><li>Set up CI/CD: automated checks and beta deployments with GitHub Actions, Terraform and AWS.</li><li>Tested the whole app as every kind of user and sent the team clear bug reports.</li></ul></details></article>
 <article class="job"><h3>Legal assistant</h3><p class="when"><b>Law firm in Dhaka</b> January 2019 to October 2026</p><p>I worked with legal papers and clients while I studied computer science. I also taught students.</p></article>
 </section>
 
+<section id="apps"><span id="stores"></span><div class="wrap">
+<header><h2>Ten apps you can open now</h2><p>My own concept projects, with invented names. Everything works up to the last step, where a message appears instead of an order. Each one has a night and a day side, and so do these pictures.</p></header>
+<ul class="tiles">
+<li class="tile" id="nodipaar"><img src="https://shrohan2003.github.io/img/apps/nodipaar-night.webp" data-day="https://shrohan2003.github.io/img/apps/nodipaar-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/nodipaar/" target="_blank" rel="noopener">Nodipaar</a></h3><a class="code" href="https://github.com/shrohan2003/nodipaar" target="_blank" rel="noopener">Code<span class="sr"> of Nodipaar</span></a><p>Clothes, by colour and real stock</p></li>
+<li class="tile" id="jorr"><img src="https://shrohan2003.github.io/img/apps/jorr-night.webp" data-day="https://shrohan2003.github.io/img/apps/jorr-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/jorr/" target="_blank" rel="noopener">Jorr</a></h3><a class="code" href="https://github.com/shrohan2003/jorr" target="_blank" rel="noopener">Code<span class="sr"> of Jorr</span></a><p>A home gym that fits your room</p></li>
+<li class="tile" id="saatbigha"><img src="https://shrohan2003.github.io/img/apps/saatbigha-night.webp" data-day="https://shrohan2003.github.io/img/apps/saatbigha-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/saatbigha/" target="_blank" rel="noopener">Saat Bigha</a></h3><a class="code" href="https://github.com/shrohan2003/saatbigha" target="_blank" rel="noopener">Code<span class="sr"> of Saat Bigha</span></a><p>Farm food, only in its season</p></li>
+<li class="tile" id="kilohm"><img src="https://shrohan2003.github.io/img/apps/kilohm-night.webp" data-day="https://shrohan2003.github.io/img/apps/kilohm-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/kilohm/" target="_blank" rel="noopener">Kilohm</a></h3><a class="code" href="https://github.com/shrohan2003/kilohm" target="_blank" rel="noopener">Code<span class="sr"> of Kilohm</span></a><p>Electronics, all on one chart</p></li>
+<li class="tile" id="choukath"><img src="https://shrohan2003.github.io/img/apps/choukath-night.webp" data-day="https://shrohan2003.github.io/img/apps/choukath-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/choukath/" target="_blank" rel="noopener">Choukath</a></h3><a class="code" href="https://github.com/shrohan2003/choukath" target="_blank" rel="noopener">Code<span class="sr"> of Choukath</span></a><p>Furniture that fits through your door</p></li>
+<li class="tile" id="galbhora"><img src="https://shrohan2003.github.io/img/apps/galbhora-night.webp" data-day="https://shrohan2003.github.io/img/apps/galbhora-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/galbhora/" target="_blank" rel="noopener">Galbhora</a></h3><a class="code" href="https://github.com/shrohan2003/galbhora" target="_blank" rel="noopener">Code<span class="sr"> of Galbhora</span></a><p>Homes and wheels that fit your hamster</p></li>
+<li class="tile" id="mohora"><img src="https://shrohan2003.github.io/img/apps/mohora-night.webp" data-day="https://shrohan2003.github.io/img/apps/mohora-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/mohora/" target="_blank" rel="noopener">Mohora</a></h3><a class="code" href="https://github.com/shrohan2003/mohora" target="_blank" rel="noopener">Code<span class="sr"> of Mohora</span></a><p>Music gear you can hear as a band</p></li>
+<li class="tile" id="khop"><img src="https://shrohan2003.github.io/img/apps/khop-night.webp" data-day="https://shrohan2003.github.io/img/apps/khop-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/khop/" target="_blank" rel="noopener">Khop</a></h3><a class="code" href="https://github.com/shrohan2003/khop" target="_blank" rel="noopener">Code<span class="sr"> of Khop</span></a><p>Pigeon feed, lofts and leg rings</p></li>
+<li class="tile" id="mogoj"><img src="https://shrohan2003.github.io/img/apps/mogoj-night.webp" data-day="https://shrohan2003.github.io/img/apps/mogoj-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/mogoj/" target="_blank" rel="noopener">Mogoj</a></h3><a class="code" href="https://github.com/shrohan2003/mogoj" target="_blank" rel="noopener">Code<span class="sr"> of Mogoj</span></a><p>RAM and PC parts that really fit</p></li>
+<li class="tile" id="maathkhali"><img src="https://shrohan2003.github.io/img/apps/maathkhali-night.webp" data-day="https://shrohan2003.github.io/img/apps/maathkhali-day.webp" width="540" height="675" alt="" loading="lazy">
+<h3><a href="https://shrohan2003.github.io/maathkhali/" target="_blank" rel="noopener">Maath Khali</a></h3><a class="code" href="https://github.com/shrohan2003/maathkhali" target="_blank" rel="noopener">Code<span class="sr"> of Maath Khali</span></a><p>Runs a football turf, hour by hour</p></li>
+</ul></div></section>
+
 <div class="wrap pair">
-<section id="build"><span id="services"></span><h2>Need something built? Contact me.</h2>
-<p>We take paid projects, big and small, from the first drawing to the day it goes online.</p>
+<section id="build"><span id="services"></span><h2>Have a job or a project for me?</h2>
+<p>Hire me for a job, or tell me what you need built. We take paid projects, big and small, from the first drawing to the day it goes online.</p>
 <p class="buttons"><a href="https://wa.me/8801876518572" target="_blank" rel="noopener">WhatsApp</a><a href="https://m.me/shanjidul.hasan.rohan.2025" target="_blank" rel="noopener">Messenger</a><a href="https://ig.me/m/s.h.rohan.23" target="_blank" rel="noopener">Instagram</a><a href="mailto:shanjidul.hasan.rohan@g.bracu.ac.bd">Email</a></p>
 <dl><div><dt>Online stores</dt><dd>Products, orders, admin page</dd></div><div><dt>Websites</dt><dd>Shops, clubs, offices</dd></div><div><dt>Web apps</dt><dd>Logins, roles, reports</dd></div><div><dt>Automation</dt><dd>Data pipelines, jobs, cloud</dd></div><div><dt>System design</dt><dd>High-level design (HLD)</dd></div><div><dt>Civil and legal</dt><dd>Basic civil design, legal work</dd></div></dl></section>
 
@@ -61,33 +89,8 @@ try { if (localStorage.getItem('portfolio-mode') === 'day') { document.documentE
 <ol class="line"><li><b>Design</b><span>High-level design (HLD), data flow</span></li><li><b>Build</b><span>React, Vue, TypeScript, Python</span></li><li><b>Store</b><span>PostgreSQL, MongoDB, D1</span></li><li><b>Test</b><span>pytest, Vitest, Playwright</span></li><li><b>CI/CD</b><span>GitHub Actions, Terraform</span></li><li><b>AWS</b><span>EC2, IAM, SSM, on Linux</span></li></ol></section>
 </div>
 
-<section id="apps"><span id="stores"></span><div class="wrap">
-<header><h2>Ten apps you can open now</h2><p>My own concept projects, with invented names. Everything works up to the last step, where a message appears instead of an order. Each one has a night and a day side, and so do these pictures.</p></header>
-<ul class="tiles">
-<li class="tile" id="nodipaar"><img src="img/apps/nodipaar-night.webp" data-day="img/apps/nodipaar-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/nodipaar/" target="_blank" rel="noopener">Nodipaar</a></h3><a class="code" href="https://github.com/shrohan2003/nodipaar" target="_blank" rel="noopener">Code<span class="sr"> of Nodipaar</span></a><p>Clothes, by colour and real stock</p></li>
-<li class="tile" id="jorr"><img src="img/apps/jorr-night.webp" data-day="img/apps/jorr-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/jorr/" target="_blank" rel="noopener">Jorr</a></h3><a class="code" href="https://github.com/shrohan2003/jorr" target="_blank" rel="noopener">Code<span class="sr"> of Jorr</span></a><p>A home gym that fits your room</p></li>
-<li class="tile" id="saatbigha"><img src="img/apps/saatbigha-night.webp" data-day="img/apps/saatbigha-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/saatbigha/" target="_blank" rel="noopener">Saat Bigha</a></h3><a class="code" href="https://github.com/shrohan2003/saatbigha" target="_blank" rel="noopener">Code<span class="sr"> of Saat Bigha</span></a><p>Farm food, only in its season</p></li>
-<li class="tile" id="kilohm"><img src="img/apps/kilohm-night.webp" data-day="img/apps/kilohm-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/kilohm/" target="_blank" rel="noopener">Kilohm</a></h3><a class="code" href="https://github.com/shrohan2003/kilohm" target="_blank" rel="noopener">Code<span class="sr"> of Kilohm</span></a><p>Electronics, all on one chart</p></li>
-<li class="tile" id="choukath"><img src="img/apps/choukath-night.webp" data-day="img/apps/choukath-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/choukath/" target="_blank" rel="noopener">Choukath</a></h3><a class="code" href="https://github.com/shrohan2003/choukath" target="_blank" rel="noopener">Code<span class="sr"> of Choukath</span></a><p>Furniture that fits through your door</p></li>
-<li class="tile" id="galbhora"><img src="img/apps/galbhora-night.webp" data-day="img/apps/galbhora-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/galbhora/" target="_blank" rel="noopener">Galbhora</a></h3><a class="code" href="https://github.com/shrohan2003/galbhora" target="_blank" rel="noopener">Code<span class="sr"> of Galbhora</span></a><p>Homes and wheels that fit your hamster</p></li>
-<li class="tile" id="mohora"><img src="img/apps/mohora-night.webp" data-day="img/apps/mohora-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/mohora/" target="_blank" rel="noopener">Mohora</a></h3><a class="code" href="https://github.com/shrohan2003/mohora" target="_blank" rel="noopener">Code<span class="sr"> of Mohora</span></a><p>Music gear you can hear as a band</p></li>
-<li class="tile" id="khop"><img src="img/apps/khop-night.webp" data-day="img/apps/khop-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/khop/" target="_blank" rel="noopener">Khop</a></h3><a class="code" href="https://github.com/shrohan2003/khop" target="_blank" rel="noopener">Code<span class="sr"> of Khop</span></a><p>Pigeon feed, lofts and leg rings</p></li>
-<li class="tile" id="mogoj"><img src="img/apps/mogoj-night.webp" data-day="img/apps/mogoj-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/mogoj/" target="_blank" rel="noopener">Mogoj</a></h3><a class="code" href="https://github.com/shrohan2003/mogoj" target="_blank" rel="noopener">Code<span class="sr"> of Mogoj</span></a><p>RAM and PC parts that really fit</p></li>
-<li class="tile" id="maathkhali"><img src="img/apps/maathkhali-night.webp" data-day="img/apps/maathkhali-day.webp" width="540" height="675" alt="" loading="lazy">
-<h3><a href="https://shrohan2003.github.io/maathkhali/" target="_blank" rel="noopener">Maath Khali</a></h3><a class="code" href="https://github.com/shrohan2003/maathkhali" target="_blank" rel="noopener">Code<span class="sr"> of Maath Khali</span></a><p>Runs a football turf, hour by hour</p></li>
-</ul></div></section>
-
 <section class="wrap club" id="clients"><h2>For a football club</h2>
-<a class="shots" href="https://11brothersfc-s-h-rohan.s-h-rohan94.workers.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="wide" src="img/apps/11brothers-wide-night.webp" data-day="img/apps/11brothers-wide-day.webp" width="960" height="600" alt="" loading="lazy"><img class="phone" src="img/apps/11brothers-night.webp" data-day="img/apps/11brothers-day.webp" width="480" height="1039" alt="" loading="lazy"></a>
+<a class="shots" href="https://11brothersfc-s-h-rohan.s-h-rohan94.workers.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="wide" src="https://shrohan2003.github.io/img/apps/11brothers-wide-night.webp" data-day="https://shrohan2003.github.io/img/apps/11brothers-wide-day.webp" width="960" height="600" alt="" loading="lazy"><img class="phone" src="https://shrohan2003.github.io/img/apps/11brothers-night.webp" data-day="https://shrohan2003.github.io/img/apps/11brothers-day.webp" width="480" height="1039" alt="" loading="lazy"></a>
 <div><h3>11 Brothers FC</h3>
 <p>The club was my first paying client. This is my new version of its app: the next match, your place on the pitch, fair teams in one tap and a timer for the evening. <a href="11-brothers-fc.html" target="_blank" rel="noopener">See the first version</a></p>
 <p class="buttons"><a href="https://11brothersfc-s-h-rohan.s-h-rohan94.workers.dev/" target="_blank" rel="noopener">Open the app</a><a class="plain" href="https://github.com/shrohan2003/11brothers" target="_blank" rel="noopener">Code</a></p>
@@ -107,15 +110,18 @@ try { if (localStorage.getItem('portfolio-mode') === 'day') { document.documentE
 <p>I use Claude, ChatGPT and Gemini the efficient way: the right tool for each task, small steps and clear instructions. Then I review and test everything myself before it ships.</p></section>
 
 <section id="education"><span id="background"></span><h2>Education and clubs</h2>
-<p><b>BRAC University</b>, Computer Science, 2023 to 2026. Before that <b>Dhaka City College</b> and <b>National Ideal School</b>.</p>
-<p id="activities">I founded <b>Rohan Sporting Club</b> and led it as chairman from 2021 to 2026. I was also office secretary of <b>Shikder Development Society</b>.</p></section>
+<ul class="rows two"><li><b>BRAC University</b> Computer Science, 2023 to 2026</li><li><b>Dhaka City College</b> HSC <strong>GPA 5</strong></li><li><b>National Ideal School</b> SSC <strong>GPA 5</strong></li></ul>
+<ul class="rows two" id="activities"><li><b>Rohan Sporting Club</b> Founder, and chairman since 2021</li><li><b>Shikder Development Society</b> Office secretary today</li><li><b>Youth Leadership</b> BRAC University</li></ul></section>
 </div>
 
 <section id="life"><div class="wrap">
 <header><h2>Life outside work</h2><p class="big">I am an easygoing person: simple, chill, no stress. I enjoy small things, and I can usually find something to laugh about along the way.</p></header>
-<div class="strip" role="group" aria-label="Photos of me"><button type="button" data-photo="1"><img src="img/me/sea-480.webp" width="480" height="640" alt="On a boat, at sea" loading="lazy"></button><button type="button" data-photo="0"><img src="img/me/suit-480.webp" width="480" height="640" alt="Black suit, red tie" loading="lazy"></button><button type="button" data-photo="2"><img src="img/me/mustard-480.webp" width="480" height="640" alt="In a mustard field" loading="lazy"></button><button type="button" data-photo="5"><img src="img/me/gym-480.webp" width="480" height="640" alt="At the gym" loading="lazy"></button></div>
-<div class="weight"><p><b>125 kg</b> <svg viewBox="0 0 60 24" width="60" height="24" role="img" aria-label="down to"><path d="M1 12h56M47 2l10 10-10 10" fill="none" stroke="currentColor" stroke-width="3"/></svg> <b>90 kg</b></p><p>I lost 35 kilos with the gym and a balanced diet. No magic, one normal day after another, and I am still at it.</p></div>
-<dl><div><dt>Long roads</dt><dd>I have seen almost all of Bangladesh, only a little is left. My long tours go past 600 km. Next I want to see other countries.</dd></div><div><dt>Pigeons, cats, hamsters, cows</dt><dd>I love them all. Before Eid al-Adha I can walk through the cattle markets for hours, just looking.</dd></div><div><dt>In goal</dt><dd>I loved keeping goal, number 100 for 11 Brothers FC. An ACL injury has put the gloves away for now.</dd></div><div><dt>Songs and the sea</dt><dd>I like songs and I love the sea. I have tried scuba diving, and bungee jumping may be next.</dd></div><div><dt>People first</dt><dd>I give blood: group A+, last time on 23 November 2026. I like to help, and I try to stay polite and humble. I love my country, and my faith keeps me steady.</dd></div><div><dt>One day, a farm</dt><dd>A big mixed one, from A to Z: cows, chickens, ducks, fish, a mushroom house, vegetables and fruit.</dd></div></dl>
+<div class="weight">
+<p class="before"><b>125</b> kg</p><svg class="arrow" viewBox="0 0 120 24" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="down to"><path d="M-900 12h1018M106 2l12 10-12 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="after"><b>90</b> kg</p>
+<p class="how">I was 125 kg. With the gym and a balanced diet I came down to 90. No magic, just one normal day after another, and I am still going.</p>
+<div class="strip" role="group" aria-label="Photos of me, first at 125 kg, then at 90 kg"><button type="button" data-photo="7"><img src="https://shrohan2003.github.io/img/me/waterfall-480.webp" width="480" height="640" alt="At a waterfall, when I was 125 kg" loading="lazy"></button><button type="button" data-photo="0"><img src="https://shrohan2003.github.io/img/me/suit-480.webp" width="480" height="640" alt="Black suit, red tie" loading="lazy"></button><button type="button" data-photo="1"><img src="https://shrohan2003.github.io/img/me/sea-480.webp" width="480" height="640" alt="On a boat, at sea" loading="lazy"></button><button type="button" data-photo="2"><img src="https://shrohan2003.github.io/img/me/mustard-480.webp" width="480" height="640" alt="In a mustard field" loading="lazy"></button><button type="button" data-photo="5"><img src="https://shrohan2003.github.io/img/me/gym-480.webp" width="480" height="640" alt="At the gym" loading="lazy"></button></div>
+</div>
+<dl><div><dt>Long roads</dt><dd>I have seen almost all of Bangladesh, and only a little is left. I love long road tours, and some of mine were more than 600 km. Next, I want to see other countries.</dd></div><div><dt>Pigeons, cats, hamsters, cows</dt><dd>I love all of them. Before Eid al-Adha I can walk around the cattle markets for hours, just to look at the cows.</dd></div><div><dt>In goal</dt><dd>Goalkeeper is my place on the football pitch. I wore number 100 for 11 Brothers FC. Then I hurt my knee, an ACL injury, so my gloves are resting for now.</dd></div><div><dt>Songs and the sea</dt><dd>I like songs, and I love the sea. I have already gone under the water with scuba diving, and next I may try bungee jumping.</dd></div><div><dt>People first</dt><dd>If I can help someone, I will. I try to be polite and humble with everyone I meet. I love my country, and my faith keeps me steady.</dd></div><div><dt>One day, a farm</dt><dd>My dream is one big farm with everything from A to Z: cows, chickens, ducks, fish, a mushroom house, vegetables and fruit.</dd></div></dl>
 </div></section>
 </main>
 
@@ -125,7 +131,7 @@ try { if (localStorage.getItem('portfolio-mode') === 'day') { document.documentE
 <p class="contact"><a href="https://wa.me/8801876518572" target="_blank" rel="noopener">WhatsApp</a><a href="https://m.me/shanjidul.hasan.rohan.2025" target="_blank" rel="noopener">Messenger</a><a href="https://ig.me/m/s.h.rohan.23" target="_blank" rel="noopener">Instagram</a><a href="mailto:shanjidul.hasan.rohan@g.bracu.ac.bd">Email</a></p>
 <p class="contact"><a href="tel:+8801876518572">+880 1876 518572</a></p>
 <nav class="social" aria-label="Profiles"><a href="https://github.com/shrohan2003" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/shanjidul-hasan-rohan-b96189335/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/share/1A1Qiteix7/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/s.h.rohan.23/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/RohanVai23" target="_blank" rel="noopener">X</a></nav>
-<p class="sign">Shanjidul Hasan Rohan</p>
+<p class="sign neon">Shanjidul Hasan Rohan</p>
 </div></footer>
 
 <dialog id="gallery" aria-label="Photos">
@@ -133,7 +139,7 @@ try { if (localStorage.getItem('portfolio-mode') === 'day') { document.documentE
 <img id="photo" alt="">
 <div class="gallery-bar"><button type="button" id="previous">Previous</button><p id="caption" aria-live="polite"></p><button type="button" id="next">Next</button></div>
 </dialog>
-<script>const PHOTOS = [["img/me/suit.webp", "Black suit, red tie"], ["img/me/sea.webp", "On a boat, at sea"], ["img/me/mustard.webp", "In a mustard field"], ["img/me/panjabi.webp", "An evening in a panjabi"], ["img/me/portrait.webp", "Portrait"], ["img/me/gym.webp", "At the gym"], ["img/me/monument.webp", "By a monument at night"]]</script>
-<script src="site.js?v=6" defer></script>
+<script>const PHOTOS = [["https://shrohan2003.github.io/img/me/suit.webp", "Black suit, red tie"], ["https://shrohan2003.github.io/img/me/sea.webp", "On a boat, at sea"], ["https://shrohan2003.github.io/img/me/mustard.webp", "In a mustard field"], ["https://shrohan2003.github.io/img/me/panjabi.webp", "An evening in a panjabi"], ["https://shrohan2003.github.io/img/me/portrait.webp", "Portrait"], ["https://shrohan2003.github.io/img/me/gym.webp", "At the gym"], ["https://shrohan2003.github.io/img/me/monument.webp", "By a monument at night"], ["https://shrohan2003.github.io/img/me/waterfall.webp", "At a waterfall, when I was 125 kg"]]</script>
+<script src="https://shrohan2003.github.io/site.js?v=7" defer></script>
 </body>
 </html>

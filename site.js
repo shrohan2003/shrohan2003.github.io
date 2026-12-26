@@ -26,17 +26,22 @@ button.addEventListener('click', () => {
 });
 if (root.dataset.mode === 'day') showMode();
 
-/* Place and local time in the header, until the big name has left the screen */
+/* The header shows the blood group until the big name has left the screen, then the name */
 const header = document.querySelector('.site');
-const place = header.querySelector('.place');
-if (place && 'IntersectionObserver' in window) {
-  const clock = place.querySelector('time');
-  const format = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Dhaka' });
-  const tick = () => { clock.textContent = format.format(new Date()); };
-  tick();
-  setInterval(tick, 20000);
-  place.hidden = false;
-  new IntersectionObserver(entries => header.classList.toggle('top', entries.at(-1).isIntersecting), { rootMargin: '-52px 0px 0px' }).observe(document.querySelector('h1'));
+const name = document.querySelector('.hero h1');
+if (name && 'IntersectionObserver' in window) {
+  new IntersectionObserver(entries => header.classList.toggle('top', entries.at(-1).isIntersecting), { rootMargin: '-52px 0px 0px' }).observe(name);
+
+  /* The section on the screen is marked in the menu */
+  const places = [...header.querySelectorAll('nav a')].map(a => [document.querySelector(a.hash), a]);
+  const watcher = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      const [, a] = places.find(([section]) => section === target);
+      if (isIntersecting) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    }
+  }, { rootMargin: '-45% 0px -55% 0px' });
+  for (const [section] of places) watcher.observe(section);
 }
 
 /* The line from idea to live runs once, when it comes into view */
